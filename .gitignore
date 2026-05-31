@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Віртуальні середовища
+.venv/
+venv/
+env/
+ENV/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+
+# --- Дані проєкту ---
+# Фото відомих облич — персональні дані, не комітимо в публічний репозиторій.
+# Папка лишається (через .gitkeep), але самі зображення ігноруються.
+KnownFaces/*
+!KnownFaces/.gitkeep
+
+# Згенеровані результати тестів/метрик (CSV, JSON, txt)
+tests/results/*
+!tests/results/.gitkeep

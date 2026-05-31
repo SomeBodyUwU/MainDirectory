@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+cvzone
+numpy
+face_recognition
+pyserial
